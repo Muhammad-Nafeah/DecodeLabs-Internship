@@ -1,7 +1,7 @@
 import pandas as pd
 
 #load data
-df = pd.read_excel("D:/DecodeLabs-Internship/dataset/Cleaned_Customer_Order_Dataset.xlsx")
+df = pd.read_excel("D:/DecodeLabs-Internship/Project-02/dataset/Cleaned_Customer_Order_Dataset.xlsx")
 
 #statistics
 print(df.describe())
