@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_excel("D:/DecodeLabs-Internship/dataset/Customer_Order_Dataset.xlsx")
+df = pd.read_excel("D:/DecodeLabs-Internship/Project-01/dataset/Customer_Order_Dataset.xlsx")
 
 print(df.shape)
 print(df.head())
