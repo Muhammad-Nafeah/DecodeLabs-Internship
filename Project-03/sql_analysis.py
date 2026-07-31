@@ -2,7 +2,7 @@ import pandas as pd
 import sqlite3
 
 
-df = pd.read_excel("D:/DecodeLabs-Internship/dataset/Customer_Order_Dataset.xlsx")
+df = pd.read_excel("D:/DecodeLabs-Internship/Project-03/dataset/Customer_Order_Dataset.xlsx")
 
 conn = sqlite3.connect("D:/DecodeLabs-Internship/Project-03/database/customer_order.db")
 
